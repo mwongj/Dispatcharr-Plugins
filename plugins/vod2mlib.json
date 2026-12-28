@@ -3,10 +3,10 @@
   "display_name": "VOD to Media Library (mwongj fork)",
   "author": "mwongj",
   "source_repository": "mwongj/VOD2MLIB",
-  "source_commit": "dab279bcfece35da339de0b8c54d01d3bb80db18",
-  "version": "1.21.3",
+  "source_commit": "f397c7ad044d540306af5e0b07d5a5ee246762eb",
+  "version": "1.21.4",
   "prerelease": false,
-  "release_notes": "Speeds up large first-time syncs, preserving stable 1.21.2 behavior. Fetching a missing series episode list built a new Xtream client per series, which logged in again before every request: two paced requests per series. The login result is now reused per account credentials, so each fetch is one request at the same spacing, roughly doubling the rate. Every call still carries credentials and the cached login is dropped after any failure. Includes the 1.21.2 fix for slow per-episode inventory lookups. Covered by regression tests; 498 tests pass. Existing settings, plugin identity and prior release packages are preserved.",
+  "release_notes": "Stops new leftover movie folders from building up in the library. With Deletion scope set to STRMs and unedited generated NFOs, a movie folder whose STRM was removed is now moved to the plugin's archive when only NFOs and artwork remain. Previously NFOs without a recorded hash and artwork saved by Jellyfin/Emby kept the folder in place, and media servers indexed it on every scan. Files are archived with a manifest, not deleted. The step runs after generation, so a movie that only changed source keeps its folder and artwork. STRMs only is unchanged; folders left by earlier versions, series folders and the manual Cleanup Movies action are not covered. Covered by regression tests. Existing settings, plugin identity and prior release packages are preserved.",
   "files": [
     "plugin.py",
     "plugin.json",
