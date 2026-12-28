@@ -9,16 +9,26 @@
     "registry_url": "https://github.com/mwongj/Dispatcharr-Plugins",
     "registry_name": "mwongj Plugin Forks",
     "latest": {
-      "version": "1.21.3",
-      "commit_sha": "dab279bcfece35da339de0b8c54d01d3bb80db18",
-      "url": "vod2mlib-1.21.3/vod2mlib-1.21.3.zip",
-      "latest_url": "vod2mlib-1.21.3/vod2mlib-1.21.3.zip",
-      "checksum_sha256": "2f3c1e005057107c96e7261a227520ec2a8b7be40a3e4434aae87bbf492003f4",
-      "size": 500,
+      "version": "1.21.4",
+      "commit_sha": "f397c7ad044d540306af5e0b07d5a5ee246762eb",
+      "url": "vod2mlib-1.21.4/vod2mlib-1.21.4.zip",
+      "latest_url": "vod2mlib-1.21.4/vod2mlib-1.21.4.zip",
+      "checksum_sha256": "0f1927656c7896d7f792f5aca14cc00bb5dad3d2bb6cf07e11cb7f4ec509d245",
+      "size": 505,
       "prerelease": false,
       "min_dispatcharr_version": "v0.24.0"
     },
     "versions": [
+      {
+        "version": "1.21.4",
+        "commit_sha": "f397c7ad044d540306af5e0b07d5a5ee246762eb",
+        "url": "vod2mlib-1.21.4/vod2mlib-1.21.4.zip",
+        "latest_url": "vod2mlib-1.21.4/vod2mlib-1.21.4.zip",
+        "checksum_sha256": "0f1927656c7896d7f792f5aca14cc00bb5dad3d2bb6cf07e11cb7f4ec509d245",
+        "size": 505,
+        "prerelease": false,
+        "min_dispatcharr_version": "v0.24.0"
+      },
       {
         "version": "1.21.3",
         "commit_sha": "dab279bcfece35da339de0b8c54d01d3bb80db18",
